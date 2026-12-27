@@ -23,3 +23,14 @@
 </picture>
 
 </div>
+
+### Try my apps
+
+| | |
+|---|---|
+| [**Virage**](https://virage-photo.pages.dev) | A free photo editor that runs in the browser. Your photos stay on your device |
+| [**Ichor Deck**](https://ichordeck.pages.dev) | A small Windows bar for music, shortcuts and dev tools, in Rust and Tauri |
+| [**Boostpad Coach**](https://boostpad-coach.sev-richardnam.workers.dev) | Reads a Rocket League replay and tells you what to practise |
+| [**Tsumi**](https://tsumi-manga.pages.dev) | Keeps your manga collection and reading pile in order |
+
+<sub>Built with AI assistance. My games and school projects are in my [portfolio](https://stazixls.github.io/Portfolio/).</sub>
