@@ -6,6 +6,15 @@
 
 <br/>
 
+<p align="center">
+  <a href="https://github.com/StazixLS/Virage"><img src="https://raw.githubusercontent.com/StazixLS/StazixLS/main/apps/virage.webp" alt="Virage, a complete photo editor in your browser" width="49%"></a>
+  <a href="https://ichordeck.pages.dev"><img src="https://raw.githubusercontent.com/StazixLS/StazixLS/main/apps/ichor.webp" alt="Ichor Deck, music, shortcuts and dev tools in one small Windows bar" width="49%"></a>
+  <a href="https://boostpad-coach.sev-richardnam.workers.dev"><img src="https://raw.githubusercontent.com/StazixLS/StazixLS/main/apps/boostpad.webp" alt="Boostpad Coach, reads your Rocket League replay and tells you what to practise" width="49%"></a>
+  <a href="https://tsumi-manga.pages.dev"><img src="https://raw.githubusercontent.com/StazixLS/StazixLS/main/apps/tsumi.webp" alt="Tsumi, your manga collection and reading pile, in order" width="49%"></a>
+</p>
+
+<p align="center">My games and school projects are in my <a href="https://stazixls.github.io/Portfolio/">portfolio</a>.</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StazixLS/StazixLS/main/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/StazixLS/StazixLS/main/stats-light.svg">
@@ -23,14 +32,3 @@
 </picture>
 
 </div>
-
-### Try my apps
-
-| | |
-|---|---|
-| [**Virage**](https://virage-photo.pages.dev) | A free photo editor that runs in the browser. Your photos stay on your device |
-| [**Ichor Deck**](https://ichordeck.pages.dev) | A small Windows bar for music, shortcuts and dev tools, in Rust and Tauri |
-| [**Boostpad Coach**](https://boostpad-coach.sev-richardnam.workers.dev) | Reads a Rocket League replay and tells you what to practise |
-| [**Tsumi**](https://tsumi-manga.pages.dev) | Keeps your manga collection and reading pile in order |
-
-<sub>Built with AI assistance. My games and school projects are in my [portfolio](https://stazixls.github.io/Portfolio/).</sub>
